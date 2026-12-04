@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10505,
+      "sha256": "87970efb581defb43aae5ba7d0db0daebeaf2d19ac5742eb47db367507363c99"
+    },
+    "report.md": {
+      "bytes": 1926,
+      "sha256": "e194d1b866dc31edf7462860e9b64adf9437ca5b73ef0684e07468239f5d0330"
+    }
+  },
+  "created_at": "2026-12-04T11:12:27Z",
+  "engine": "context_compaction",
+  "engine_module": "cain_a75_engines/contextcompaction/engine.py",
+  "name": "Context Integrity Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-015",
+  "status": "DELIVERABLE"
+}
